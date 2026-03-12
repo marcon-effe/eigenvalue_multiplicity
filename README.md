@@ -8,28 +8,22 @@ The project evaluates the roots of the characteristic equation $f(z) = \det(A - 
 
 ## Features
 
-* 
-**Custom Matrix Generation**: Build test matrices by specifying unique eigenvalues alongside their desired algebraic and geometric multiplicities.
+* **Custom Matrix Generation**: Build test matrices by specifying unique eigenvalues alongside their desired algebraic and geometric multiplicities.
 
 
-* 
-**Newton's Method Root-Finding**: Iteratively calculates eigenvalues from initial guesses using Newton's method on the matrix's characteristic polynomial.
+* **Newton's Method Root-Finding**: Iteratively calculates eigenvalues from initial guesses using Newton's method on the matrix's characteristic polynomial.
 
 
-* 
-**Algebraic Multiplicity Estimation**: Employs a modified Newton's method combined with convergence heuristics to estimate the algebraic multiplicity of a found eigenvalue.
+* **Algebraic Multiplicity Estimation**: Employs a modified Newton's method combined with convergence heuristics to estimate the algebraic multiplicity of a found eigenvalue.
 
 
-* 
-**Geometric Multiplicity Estimation**: Uses LU factorization on $A - \lambda I$ to determine the geometric multiplicity by evaluating the rank deficiency based on a custom tolerance.
+* **Geometric Multiplicity Estimation**: Uses LU factorization on $A - \lambda I$ to determine the geometric multiplicity by evaluating the rank deficiency based on a custom tolerance.
 
 
-* 
-**Diagonalizability Check**: Automatically compares the estimated algebraic and geometric multiplicities to determine if the matrix is diagonalizable.
+* **Diagonalizability Check**: Automatically compares the estimated algebraic and geometric multiplicities to determine if the matrix is diagonalizable.
 
 
-* 
-**Visualization**: Plots the convergence of $f(z)$ across iterations for different initial guesses to help visualize the Newton method's behavior.
+* **Visualization**: Plots the convergence of $f(z)$ across iterations for different initial guesses to help visualize the Newton method's behavior.
 
 
 
